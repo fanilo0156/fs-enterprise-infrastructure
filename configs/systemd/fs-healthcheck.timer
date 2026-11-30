@@ -1,0 +1,11 @@
+[Unit]
+Description=FS Enterprise - Supervision periodique
+
+[Timer]
+OnBootSec=30s
+OnUnitActiveSec=5min
+AccuracySec=1s
+Unit=fs-healthcheck.service
+
+[Install]
+WantedBy=timers.target

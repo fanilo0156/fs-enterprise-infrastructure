@@ -1,0 +1,22 @@
+# Secrets et identifiants
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+*password*
+*secret*
+id_rsa*
+id_ed25519*
+
+# Sauvegardes et journaux
+*.log
+*.dump
+*.sql.gz
+*.tar.gz
+backups/
+
+# Fichiers temporaires
+*.tmp
+*.swp

@@ -1,0 +1,16 @@
+[Unit]
+Description=FS Enterprise - Supervision systeme
+After=network.target dbus.service
+
+[Service]
+Type=oneshot
+User=fs_healthcheck
+DynamicUser=no
+ExecStart=/usr/local/sbin/fs-healthcheck.sh
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=yes
+CapabilityBoundingSet=
+StandardOutput=journal
+StandardError=journal
