@@ -2,7 +2,7 @@
 Description=FS Enterprise - Supervision periodique
 
 [Timer]
-OnBootSec=30s
+OnBootSec=3min
 OnUnitActiveSec=5min
 AccuracySec=1s
 Unit=fs-healthcheck.service
